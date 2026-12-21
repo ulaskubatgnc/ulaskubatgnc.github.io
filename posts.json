@@ -1,0 +1,20 @@
+[
+  {
+    "id": "bearingapp-rul",
+    "title": "BearingApp: IMS ve XJTU-SY ile RUL Tahmini",
+    "date": "2026-08-20",
+    "category": "Mühendislik",
+    "tags": ["MATLAB", "LSTM", "Vibration"],
+    "summary": "Titreşim öznitelik çıkarımı ve sağlık göstergesi füzyonuyla kalan ömür tahmini.",
+    "body": "BearingApp masaüstü uygulamasında IMS ve XJTU-SY veri setlerinden elde edilen sinyalleri işleyip LSTM tabanlı RUL tahmini kurguladım."
+  },
+  {
+    "id": "fabric-xp-grinder",
+    "title": "Minecraft 26.3 Fabric Modu: xp-grinder ve orderboard",
+    "date": "2026-12-10",
+    "category": "Modding",
+    "tags": ["Java 25", "Fabric", "Gradle"],
+    "summary": "Dayanıklılık ve nadirliğe göre XP üreten blok varlığı ile JSON konfigürasyonlu istek panosu.",
+    "body": "Özel hitbox ve ses efektlerine sahip yakıtlı çöp kutusu blok varlığı ile modpack uyumlu günlük görev panosunu bir araya getirdim."
+  }
+]
